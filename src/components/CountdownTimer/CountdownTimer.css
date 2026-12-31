@@ -1,0 +1,6 @@
+.countdown-timer { text-align: center; }
+.countdown-timer h1 { font: 400 clamp(1.8rem, 5vw, 3.6rem)/1.2 Italiana, serif; margin-bottom: 1.5em; }
+.countdown { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(8px, 2vw, 24px); }
+.countdown-item { width: clamp(76px, 18vw, 150px); aspect-ratio: 1; border-radius: 50%; border: 1px solid #e8c37a88; background: #070b1a88; display: grid; place-content: center; }
+.value { font: 400 clamp(1.8rem, 5vw, 3.6rem) Italiana, serif; color: #e8c37a; }
+.label { font-size: .8rem; color: #c9d1e0; }

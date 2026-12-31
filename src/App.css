@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Cormorant+Garamond:wght@500;600&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app { height: 100%; color: #f4f1ff; background: #070b1a; font-family: 'Cormorant Garamond', Georgia, serif; }
+.gold-btn { position: relative; border: 0; border-radius: 99px; padding: 14px 28px; font: 600 1.1rem 'Cormorant Garamond', serif; background: #e8c37a; color: #070b1a; cursor: pointer; transition: transform .2s, box-shadow .2s; }
+.gold-btn:hover { transform: translateY(-2px); box-shadow: 0 0 28px #e8c37a88; }
+.fireworks { position: fixed; inset: 0; pointer-events: none; z-index: 900; }
+.intro { position: fixed; inset: 0; z-index: 2000; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; text-align: center; padding: 16px; background: radial-gradient(circle at 50% 35%, #18244a, #03050d 70%); font-size: 1.4rem; }
+.intro h1 { font: 400 clamp(5rem, 25vw, 15rem)/1 Italiana, serif; color: #e8c37a; text-shadow: 0 0 40px #e8c37a66; }
+.sound { position: fixed; bottom: 12px; left: 12px; z-index: 1000; display: flex; gap: 8px; align-items: center; }
+.sound button { min-height: 44px; padding: 0 14px; border-radius: 99px; border: 1px solid #e8c37a88; background: #070b1acc; color: #f4f1ff; }
+.sound input { width: 90px; accent-color: #e8c37a; }
+.letter-page { height: 100%; overflow-y: auto; display: flex; flex-direction: column; align-items: center; justify-content: safe center; padding: 90px 16px; perspective: 900px; background: radial-gradient(circle, #18244a, #070b1a 70%); }
+.envelope { position: relative; flex: none; width: min(420px, 90vw); aspect-ratio: 3/2; border: 0; border-radius: 8px; background: #e9dfcc; cursor: pointer; box-shadow: 0 30px 70px #0009; transition: transform .3s; }
+.envelope:hover { transform: translateY(-8px) rotate(-1deg); }
+.flap { position: absolute; inset: 0 0 45%; background: #d8cbb0; clip-path: polygon(0 0, 100% 0, 50% 100%); }
+.seal { position: absolute; top: 55%; left: 50%; translate: -50% -50%; width: 64px; height: 64px; border-radius: 50%; background: #b23a55; color: #fff; display: grid; place-content: center; font-size: 1.8rem; }
+.to { position: absolute; bottom: 12%; width: 100%; left: 0; font: 600 1.5rem 'Cormorant Garamond', serif; color: #33263a; }
+.paper { flex: none; width: min(560px, 100%); min-height: 340px; padding: 40px 28px; border-radius: 6px; background: #f6efe0; color: #2a2135; display: flex; flex-direction: column; justify-content: space-between; align-items: center; gap: 24px; text-align: center; font-size: 1.5rem; line-height: 1.6; }
+.confession { justify-content: center; }
+.confession h1 { font: 400 clamp(2.4rem, 9vw, 4rem)/1.2 Italiana, serif; color: #b23a55; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (prefers-reduced-motion: reduce) { .gold-btn, .envelope { transition: none; } .countdown-video { display: none; } }
